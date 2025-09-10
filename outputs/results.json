@@ -1,0 +1,57 @@
+{
+  "video": "G:\\Projects\\Ad_Break\\data\\clip.mp4",
+  "scene_count": 94,
+  "ad_slots_count": 3,
+  "params": {
+    "scene_threshold": 30.0,
+    "silence_db": -40,
+    "min_silence_ms": 1000,
+    "max_dist_to_cut": 2.0,
+    "min_gap": 120.0,
+    "context_window": 10.0,
+    "keywords_top_n": 5
+  },
+  "ad_slots": [
+    {
+      "slot_index": 1,
+      "timestamp_sec": 93.079,
+      "context_window_sec": [
+        83.079,
+        103.079
+      ],
+      "confidence": 0.705,
+      "transcript": "",
+      "keywords": []
+    },
+    {
+      "slot_index": 2,
+      "timestamp_sec": 240.088,
+      "context_window_sec": [
+        230.088,
+        250.088
+      ],
+      "confidence": 0.601,
+      "transcript": " Don't worry about him I can handle him. How to get a lot more of him as soon as they find out about us. Truckers out of gas. This pump out here is locked as there are key. We can try to get out of here if we get some gas. Is there a key?",
+      "keywords": [
+        "gas",
+        "truckers",
+        "pump",
+        "locked",
+        "handle"
+      ]
+    },
+    {
+      "slot_index": 3,
+      "timestamp_sec": 372.599,
+      "context_window_sec": [
+        362.599,
+        382.599
+      ],
+      "confidence": 0.643,
+      "transcript": " Two of them. Two of them. Two of them out there. Have you seen me more around here? I can-",
+      "keywords": [
+        "seen"
+      ]
+    }
+  ]
+}
